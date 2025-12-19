@@ -1,0 +1,124 @@
+.backend-portfolio-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  color: var(--text);
+}
+
+.backend-portfolio-navbar__links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  gap: 26px;
+}
+
+.backend-portfolio-navbar__link {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 17px;
+  letter-spacing: 0.2px;
+  font-weight: 600;
+  padding: 6px 2px;
+  position: relative;
+}
+
+.backend-portfolio-navbar__link--active {
+  color: var(--text);
+}
+
+.backend-portfolio-navbar__link--active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 2px;
+  background: rgba(244, 211, 94, 0.85);
+  border-radius: 999px;
+}
+
+.backend-portfolio-navbar__link:focus-visible {
+  outline: 2px solid rgba(244, 211, 94, 0.75);
+  outline-offset: 3px;
+  border-radius: 8px;
+}
+
+.backend-portfolio-navbar__link:hover {
+  color: var(--text);
+}
+
+.backend-portfolio-navbar__right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.backend-portfolio-navbar__social {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.backend-portfolio-navbar__social:hover {
+  color: var(--text);
+}
+
+.backend-portfolio-navbar__socialIcon {
+  width: 18px;
+  height: 18px;
+  display: grid;
+  place-items: center;
+  color: rgba(255, 255, 255, 0.92);
+  font-size: 12px;
+  line-height: 1;
+}
+
+.backend-portfolio-navbar__socialText {
+  color: inherit;
+}
+
+.backend-portfolio-navbar__btn {
+  height: 30px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 14px;
+  border-radius: 8px;
+  border: 2px solid rgba(244, 211, 94, 0.65);
+  background: transparent;
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.backend-portfolio-navbar__btn:hover {
+  border-color: rgba(244, 211, 94, 0.95);
+  background: rgba(244, 211, 94, 0.08);
+}
+
+.backend-portfolio-navbar__btn:focus-visible {
+  outline: 2px solid rgba(244, 211, 94, 0.75);
+  outline-offset: 3px;
+}
+
+.backend-portfolio-navbar__btnIcon {
+  display: grid;
+  place-items: center;
+  width: 18px;
+  height: 18px;
+}
+
+@media (max-width: 860px) {
+  .backend-portfolio-navbar__socialText {
+    display: none;
+  }
+
+  .backend-portfolio-navbar__links {
+    justify-content: flex-start;
+    gap: 16px;
+  }
+}

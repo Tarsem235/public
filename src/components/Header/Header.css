@@ -1,0 +1,46 @@
+.backend-portfolio-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: transparent;
+  backdrop-filter: none;
+  border-bottom: 0;
+  padding: 8px 14px;
+}
+
+.backend-portfolio-header__inner {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
+}
+
+.backend-portfolio-header__inner > .backend-portfolio-navbar {
+  flex: 1;
+}
+
+.backend-portfolio-header__brand {
+  font-weight: 700;
+  font-size: clamp(20px, 2.4vw, 34px);
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+  padding: 0;
+  border-radius: 0;
+  border: 0;
+  background: transparent;
+  position: relative;
+  margin: 0;
+}
+
+.backend-portfolio-header__brand::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 62px;
+  height: 3px;
+  background: var(--accent);
+  border-radius: 999px;
+  opacity: 0.95;
+}

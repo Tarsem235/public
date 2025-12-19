@@ -1,0 +1,30 @@
+.backend-portfolio-footer {
+  margin-top: 26px;
+  padding: 18px 0 24px;
+  border-top: 1px solid var(--border);
+}
+
+.backend-portfolio-footer__inner {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.backend-portfolio-footer__title {
+  font-size: 12px;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+.backend-portfolio-footer__text {
+  color: var(--text);
+  font-size: 14px;
+}
+
+.backend-portfolio-footer__meta {
+  color: var(--muted-2);
+  font-size: 12px;
+}
